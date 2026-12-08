@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Results</title>
+</head>
+<body>
+    <h1>Results</h1>
+    <p>{{ results }}</p>
+
+    {% if results >= 50 %}
+        <p>You passed with a score of {{ results }}</p>
+    {% else %}
+        <p>You failed with a score of {{ results }}</p>
+    {% endif%}
+</body>
+</html>

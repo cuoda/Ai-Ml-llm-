@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Results</title>
+</head>
+<body>
+    <h1>Results</h1>
+    <p>{{ results.score }}</p>
+    <p>{{ results.results }}</p>
+    <p>{{ results.message }}</p>
+
+    <table border=2>
+        {% for key, value in results.items() %}
+            <tr>
+                {#This is how you can iterate through a dictionary#}
+                <td>{{ key }}</td>
+                <td>{{ value }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
